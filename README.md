@@ -121,6 +121,13 @@ Example file: `result.srj`
 
 This CLI-tool is based on the [comunica-query platorm](https://github.com/comunica/comunica/tree/master/packages/actor-init-sparql#readme). The _request_-order (in which requests are executed and recorded) can differ from other query-engines, keep this in mind when using this tool. If support for other query-engines is needed this can be done via an issue or a pull-request. When executing a query that makes use of sources which are not `TPF`- or `SPARQL` resources only the `TPF`- or `SPARQL` request-response pairs will be recorded. Other request-response pairs will be recorded in the future.
 
+## Contributing
+
+AI-assisted contributions are welcome, but they must be motivated by the need of a real human.
+Contributions from AI bots that scan issue trackers and make PRs just to increase their contribution count are not allowed.
+That is because it's easier for us maintainers to generate a PR with AI and review it,
+than it is to review an AI-generated PR by someone else.
+
 ## License
 
 This software is written by [Manu De Buck](https://github.com/ManuDeBuck) and is released under the [MIT license](https://github.com/ManuDeBuck/ldf-recorder/blob/master/LICENSE)
